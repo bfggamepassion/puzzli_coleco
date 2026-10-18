@@ -22,3 +22,5 @@ const char txt_tryscore[29] = "NOW TRY DO TO A BETTER SCORE";
 
 
 
+const char txt_music_on[]     = "MUSIC ON         ";
+const char txt_music_off[]    = "MUSIC OFF        ";
