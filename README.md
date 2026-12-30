@@ -55,3 +55,7 @@ Le simulateur (`tools/cvsim.py`) a besoin du BIOS ColecoVision. Son chemin se r�
 - `go_nextLevel` dépendait d'un `char` signé (boucle infinie si le `char` devient non signé).
 - Le menu et l'écran de game over pouvaient être validés par le bouton encore enfoncé.
 - Les étoiles de l'écran de fin débordaient de la table des noms.
+
+## Version Amstrad CPC 6128
+
+Le portage CPC est dans [`cpc/`](cpc/README.md) : `build_cpc.bat` crée `build/puzzli_cpc.dsk`.
